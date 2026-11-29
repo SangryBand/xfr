@@ -1,3 +1,3 @@
 # profile-title: XFR Oleg Servers
 
-vless://a7cb23b5-e8f5-42f1-a575-e26566fd83bf@151.245.140.241:41753?type=tcp&encryption=none&security=reality&pbk=w_WvS5Gq6eV252TLItTTMeT9fv1_4zwjN46w6EAWNGs&fp=chrome&sni=&sid=d5&spx=%2F&flow=xtls-rprx-vision#VPS-H-FI-1%20VLESS-Oleg
+vless://96cd0582-81ee-4972-b692-1efe8ee16b22@77.91.94.64:32196?type=tcp&encryption=none&security=reality&pbk=2Fxpgchfs5KrcVxFV9kfX23junX0my5eT_Gbp0uUBRA&fp=chrome&sni=&sid=5c67&spx=%2F&flow=xtls-rprx-vision#%F0%9F%87%B7%F0%9F%87%BA%20%5BVPS-H-RU-1%5D%20VLESS-Oleg
